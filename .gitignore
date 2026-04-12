@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Environment
+.env
+application-local.yaml
+
+# OS
+.DS_Store
+Thumbs.db

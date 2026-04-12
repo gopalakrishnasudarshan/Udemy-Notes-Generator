@@ -1,10 +1,9 @@
 package com.udemy.notesgenerator.service;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
-import com.udemy.notesgenerator.api.dto.NotesRequest;
-import com.udemy.notesgenerator.api.dto.NotesResponse;
+import com.udemy.notesgenerator.dto.NotesRequest;
+import com.udemy.notesgenerator.dto.NotesResponse;
 import org.springframework.ai.chat.client.ChatClient;
-import org.springframework.ai.chat.prompt.PromptTemplate;
 import org.springframework.stereotype.Service;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.DeserializationFeature;
@@ -88,11 +87,11 @@ public class NotesService {
 
         return new NotesResponse.NotesJson(
                 "Notes",
-                List.of("The model output could not be parsed as a valid Json",
+                List.of("The model output could not be parsed as a valid JSON",
                         "Returning fallback notes. Try a shorter transcript or different prompt or model. "),
                 List.of(new NotesResponse.Section(
                         "Transcript (fallback)",
-                        List.of("Trnascript length: " + transcript.length() + " characters "),
+                        List.of("Transcript length: " + transcript.length() + " characters "),
                         List.of()
 
                 )),

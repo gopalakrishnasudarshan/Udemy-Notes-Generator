@@ -1,4 +1,4 @@
-package com.udemy.notesgenerator.api.dto;
+package com.udemy.notesgenerator.dto;
 
 import java.util.List;
 

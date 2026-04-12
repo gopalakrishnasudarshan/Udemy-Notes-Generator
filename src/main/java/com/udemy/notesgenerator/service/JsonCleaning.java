@@ -15,7 +15,7 @@ public final class JsonCleaning {
             char c = text.charAt(i);
             if(c == '{'){
                 depth++;
-            } else if ( c == '{') {
+            } else if ( c == '}') {
                 depth--;
 
             }

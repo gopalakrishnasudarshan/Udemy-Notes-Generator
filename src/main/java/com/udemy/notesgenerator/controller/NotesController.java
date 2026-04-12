@@ -1,7 +1,7 @@
-package com.udemy.notesgenerator.api;
+package com.udemy.notesgenerator.controller;
 
-import com.udemy.notesgenerator.api.dto.NotesRequest;
-import com.udemy.notesgenerator.api.dto.NotesResponse;
+import com.udemy.notesgenerator.dto.NotesRequest;
+import com.udemy.notesgenerator.dto.NotesResponse;
 import com.udemy.notesgenerator.service.NotesService;
 import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -28,7 +28,7 @@ public class NotesController {
     public NotesResponse generate(@RequestBody NotesRequest request){
 
         if(request == null ||request.transcript() == null || request.transcript().isBlank()){
-            throw new ResponseStatusException(BAD_REQUEST,"transcript must not be balnk");
+            throw new ResponseStatusException(BAD_REQUEST,"transcript must not be blank");
         }
         return service.generateNotes(request);
 

@@ -1,6 +1,6 @@
 package com.udemy.notesgenerator.service;
 
-import com.udemy.notesgenerator.api.dto.NotesResponse;
+import com.udemy.notesgenerator.dto.NotesResponse;
 
 public  final class MarkDownRenderer {
 
