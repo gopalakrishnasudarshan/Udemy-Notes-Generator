@@ -158,14 +158,7 @@ The note generation pipeline has three layers of resilience:
 
 ---
 
-## Screenshots
 
-> Paste transcript → Generate Notes → Chat about your notes
 
-![App Screenshot](screenshot.png)
 
----
 
-## License
-
-MIT
